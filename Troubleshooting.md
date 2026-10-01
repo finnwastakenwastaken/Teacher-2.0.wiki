@@ -115,7 +115,8 @@ PostgreSQL wraps each migration on its own, but not the run as a whole. Put it
 back from the dump `update.sh` wrote before it started.
 
 **That dump is a plain SQL stream, not a backup archive, so `restore.sh` does
-not take it.** It is read like this, with the newest file from `/var/backups`:
+not take it.** It is read like this, with the newest file from `/var/backups` (or from
+`TEACHER_BACKUP_DIR`, if you set one):
 
 ```bash
 docker compose stop app

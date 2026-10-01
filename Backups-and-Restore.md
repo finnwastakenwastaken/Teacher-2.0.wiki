@@ -29,6 +29,7 @@ including downloading the file to their own computer.
 - **`.env`.** It holds the database password and the application key, and an
   archive is a file you are encouraged to copy onto a laptop and a USB stick.
   Back `.env` up separately, and keep it somewhere you would keep a password.
+  An update can add a setting to it, so copy it again after updating.
 - **The code.** It comes from the repository.
 
 ```bash

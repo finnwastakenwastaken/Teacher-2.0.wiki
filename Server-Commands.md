@@ -116,8 +116,11 @@ To reclaim space:
 - **Old Docker images**, after a few updates. This touches no data:
 
   ```bash
-  docker image prune -a
+  docker image prune -f
   ```
+
+  Not `prune -a`: that also deletes the previous version `update.sh` keeps for
+  going back (see [[Updating]]).
 
 - **Abandoned uploads** are cleared automatically every time the site starts.
   By hand:
