@@ -23,6 +23,7 @@ content"** — the text is not saved on its own.
 | **Image beside text** | One image the text runs alongside |
 | **Insert a YouTube video** | Paste a YouTube link |
 | **Insert a table** | A 3 × 3 table with a header row |
+| **Add a question** | A question with an answer students reveal with a button |
 
 ---
 
@@ -73,6 +74,38 @@ screen reader announces.
 
 Headings, tables, quotes and other embeds always start below the image rather
 than wrapping around it. Paragraphs and lists wrap — that is the whole point.
+
+---
+
+## Questions with a hidden answer
+
+**Add a question** puts a question block on the page: a box for the question
+and, below it, a box for the answer. Students see the question with an
+**Answer** button under it, and the answer only appears when they click it —
+so they can try it themselves first. Clicking again hides it.
+
+- **Numbering is automatic.** Questions are shown as *Question 1*,
+  *Question 2* and so on, in page order. Move or delete one and the rest
+  renumber themselves.
+- **You see the answer while you write it.** In the editor the answer box is
+  always open, with a note above it saying students only see it after a click.
+- **Both boxes take formatted text, lists, tables and pictures.** Put the
+  cursor in the question or the answer and use **Insert images** or **Image
+  beside text** as anywhere else. Pictures you upload there are compressed
+  exactly like every other upload. Headings, files and videos cannot go inside
+  a question.
+- **To delete a question**, use the bin icon at its top right.
+- **Questions are open questions.** Students do not type an answer on the site;
+  it is a way to check their own work.
+
+**What the site does with this.** Nothing is recorded when a student opens an
+answer — the site cannot tell who looked, or whether anyone did. Search finds a
+page by its questions but never by its answers, so a search result cannot give
+an answer away.
+
+> **An answer is hidden, not secret.** It is part of the page, so a student who
+> knows how to look at a page's source can find it. Use questions for practice,
+> not for a test. A hidden answer is also not printed.
 
 ---
 
